@@ -1,4 +1,4 @@
-# 数学可视化短视频 · 成片包（2026-11-11 ~ 2026-11-30）
+# 数学可视化短视频 · 成片包（2026-11-11 ~ 2026-12-01）
 
 最近七条，均为 1080×1920、30fps、H.264；前五条 20 秒，泰勒公式 30 秒，生日悖论 20 秒。每个文件夹里有：带配音成片（`-voiced.mp4`）、
 静音成片、封面（泰勒公式只有竖版）、渲染脚本、封面脚本、配音脚本、配音分段 mp3。
@@ -72,6 +72,7 @@
 - 03 号 Codex《Codex上车，0元就能用》：20 秒真实素材版已成片（备用，未发布），脚本 douyin-ai-video/build_video03.py；动画长版 03B（Remotion，横屏 1920×1080，129.6 秒，41 句口播）2026-11-26 16:28 发布，视频 ID `7712394057363901706`，发布后“审核中”；音频未核实。
 - 04 号 Claude Code《Claude Code 上车，免费档上不了》：2026-11-28 13:10 发布，视频 ID `7713085155699002643`，链接 https://www.douyin.com/video/7713085155699002643；24h 定论（2026-11-29 21:38 复盘）：209 播、0 涨粉、5 秒完播 26.25%（7 日基线 39.52%），推流已停；按 11-28 规则，05 期先改钩子再建。计划见 douyin-ai-video/plan-04-claude-20s.md，制作脚本见 douyin-ai-video/media/claude04/。
 - 05 号 Grok《三十块买俩月Grok只剩2天》：2026-11-30 18:06 已发布，视频 ID `7713903859130764598`，链接 https://www.douyin.com/video/7713903859130764598，作品总数 40→41；封面改用默认首帧；音频未核实，需手机上听一次。用户反馈画面抖动：assemble_video05.py 的 zoompan 缩放所致，下期起禁用 zoompan 做缩放。计划见 douyin-ai-video/plan-05-grok-20s.md，制作脚本见 douyin-ai-video/media/grok05/，发布记录见 douyin-ai-video/published-log.md。
+- 06 号 MuseLink《别再复制粘贴代码了！Muse 接进本地自己干》：2026-12-01 11:13 已发布，视频 ID `7714168486473370934`，链接 https://www.douyin.com/video/7714168486473370934，作品总数 41→42；横版 1920×1080，83 秒，Remotion 动画信息图 + MuseLink 官方仓库真实截图，26 句口播；本期未用 zoompan 做缩放（落实 05 期抖动教训）；音频未核实，需手机上听一次。计划见 douyin-ai-video/plan-06-muselink.md，制作脚本见 douyin-ai-video/muselink06-remotion/ 与 douyin-ai-video/media/muselink06/，发布记录见 douyin-ai-video/published-log.md。
 - 新规矩（2026-11-26）：合集系列例外——可做动画、不限制时长、不强制真实素材，但动画+真实素材混着来、横屏 1920×1080、设计要精致；其他 AI 视频（如 02 号新闻式）仍按真实素材 + ~20 秒走。2026-11-27 抖音停发一天，11-28 再发。
 - 详细发布记录见 douyin-ai-video/published-log.md；成片视频与封面不入库，只留脚本、策划与记录。
 
